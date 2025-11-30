@@ -79,7 +79,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     }
 
-  // Reset 
+  // Reset form
     function resetForm() {
         form.reset();
         emailInput.classList.remove('is-invalid', 'is-valid');

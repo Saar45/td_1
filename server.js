@@ -20,10 +20,10 @@ mongoose
     useUnifiedTopology: true,
   })
   .then(() => {
-    console.log("✅ Connecté à MongoDB avec succès");
+    console.log("Connecté à MongoDB avec succès");
   })
   .catch((error) => {
-    console.error("❌ Erreur de connexion à MongoDB:", error.message);
+    console.error("Erreur de connexion à MongoDB:", error.message);
   });
 
 // Define le schéma MongoDB pour les subscribers
@@ -220,8 +220,8 @@ app.listen(PORT, () => {
 
 /* Stop server gracefully
 process.on("SIGINT", async () => {
-  console.log("\n🛑 Arrêt du serveur...");
+  console.log("\n Arrêt du serveur...");
   await mongoose.connection.close();
-  console.log("✅ Connexion MongoDB fermée");
+  console.log("Connexion MongoDB fermée");
   process.exit(0);
 });*/
