@@ -1,3 +1,8 @@
+# URL REPO
+
+Clonez le projet en entier pour une meilleure expérience / évaluation
+https://github.com/Saar45/td_1
+
 # TD Newsletter - Node.js, Express et MongoDB
 
 Application web complète d'inscription à une newsletter avec validation côté client et serveur, utilisant AJAX pour une expérience utilisateur sans rechargement de page.
