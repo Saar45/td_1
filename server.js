@@ -3,7 +3,15 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 const path = require("path");
 
+const path = require("path");
+const csrf = require("csurf");
+const express = require("express");
+
 const app = express();
+const csrfProtection = csrf({ cookie: true });
+const PORT = process.env.PORT || 3000;
+
+app.use(csrfProtection);
 const PORT = process.env.PORT || 3000;
 
 // Middleware

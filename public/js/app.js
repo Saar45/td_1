@@ -53,7 +53,11 @@ document.addEventListener('DOMContentLoaded', function() {
     function showMessage(message, isSuccess) {
         messageContainer.style.display = 'block';
         alertMessage.className = isSuccess ? 'alert alert-success' : 'alert alert-danger';
-        alertMessage.innerHTML = isSuccess 
+messageContainer.style.display = 'block';
+alertMessage.className = isSuccess ? 'alert alert-success' : 'alert alert-danger';
+alertMessage.textContent = message;
+        
+// Scroll vers le message
             ? `${message}` 
             : `${message}`;
         
